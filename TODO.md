@@ -56,7 +56,7 @@ This page serves as the main tracker for the project. It outlines the planned ma
 
 ### Release Status: 🟡 **In Progress**
 
-**Goal:** Introduce new features and improvements based on feedback from the initial prototype.
+**Goal:** Make code self starting and self sufficient 
 
 | Task | Category | Status |
 |------|----------|--------|
@@ -64,6 +64,8 @@ This page serves as the main tracker for the project. It outlines the planned ma
 | [ ] ✨ **Feature:** PDF export | `Feature` | ⏳ Pending |
 | [ ] ✨ **Feature:** conversion to MATLAB biax code angle vs. force graph | `Feature` | ⏳ Pending |
 | [ ] 📝 **Documentation:** Add more to release 0.3.0 todo | `Docs` | ⏳ Pending |
+| [x] 🐛 **Bug Fix:** Check scale on 7inch screen | `Bug` | ⏳ Pending |
+
 
 
 ---
