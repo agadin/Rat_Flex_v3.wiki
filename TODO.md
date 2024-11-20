@@ -3,12 +3,10 @@
 This page serves as the main tracker for the project. It outlines the planned major releases, key milestones, and tasks. Each item can be checked off as completed. Flair indicators are used to categorize tasks and provide a quick status overview for each release.
 
 ## 🟢 Release Status Key
-- 🟢 **Active Development**
 - 🟡 **In Progress**
-- 🔴 **Blocked**
-- ✅ **Released**
+- ✅ **Done**
 - ⏳ **Pending**
-- 🚧 **Under Review**
+
 
 ---
 
@@ -38,19 +36,36 @@ This page serves as the main tracker for the project. It outlines the planned ma
 
 | Task | Category | Status |
 |------|----------|--------|
-| [ ] ✨ **Feature:** Add force calibration | `Feature` | ⏳ Pending |
-| [ ] ✨ **Feature:** Add more commands to `protocol_runner.py` (move till force, move till force or angle) | `Feature` | ⏳ Pending |
+| [ ] ✨ **Feature:** Add force calibration | `Feature` | 🟡 **In Progress** |
+| [ ] ✨ **Feature:** Congruent data save to .csv | `Feature` | ✅ **Done** |
+| [ ] ✨ **Feature:** Add more commands to `protocol_runner.py` (move till force, move till force or angle) | `Feature` | ✅ **Done**  |
 | [ ] 📝 **Documentation:** Create wiki on protocol commands and format | `Docs` | ⏳ Pending |
-| [ ] 🎨 **Design:** Update UI to have real time graph | `Design` | ⏳ Pending |
+| [ ] 🎨 **Design:** Update UI to have real time graphs | `Design` | ⏳ Pending |
 | [ ] 🎨 **Design:** Expose limit switches to UI | `Design` | ⏳ Pending |
-| [ ] 📝 **Documentation:** Create Readme README with setup instructions | `Docs` | ⏳ Pending |
-| [ ] 📝 **Documentation:** Create Readme README with setup instructions | `Docs` | ⏳ Pending |
+| [ ] 📝 **Documentation:** Create README with setup instructions | `Docs` | ⏳ Pending |
 | [ ] 🐛 **Bug Fix:** Make stepper motor more smooth | `Bug` | ⏳ Pending |
-| [ ] 🐛 **Bug Fix:** Handle case where shared memory does not start causing errors | `Bug` | ⏳ Pending |
-| [ ] 🐛 **Bug Fix:** Address issue where sometimes the force sensor gives a null feedback (rolling value?) | `Bug` | ⏳ Pending |
+| [ ] 🐛 **Bug Fix:** Handle case where shared memory does not start causing errors | `Bug` | 🟡 **In Progress** |
+| [ ] 🐛 **Bug Fix:** periodic force sensor null value (ptached 0.1.2- too fast polling) | `Bug` | ✅ **Done**  |
 | [ ] 🔧 **Refactor:** Clean up code in `stepper_motor.py` | `Refactor` | ⏳ Pending  |
 | [ ] 🖥 **Hardware:** Fix wheel attachment | `Hardware` | ⏳ Pending  |
 
 ---
+
+## 🌟 **Major Release 0.3.0: Automation and quality of life updates** 
+
+### Release Status: 🟡 **In Progress**
+
+**Goal:** Introduce new features and improvements based on feedback from the initial prototype.
+
+| Task | Category | Status |
+|------|----------|--------|
+| [ ] ✨ **Feature:** Protocol pause feature | `Feature` | ⏳ Pending  |
+| [ ] ✨ **Feature:** PDF export | `Feature` | ⏳ Pending |
+| [ ] ✨ **Feature:** conversion to MATLAB biax code angle vs. force graph | `Feature` | ⏳ Pending |
+| [ ] 📝 **Documentation:** Add more to release 0.3.0 todo | `Docs` | ⏳ Pending |
+
+
+---
+
 # 📋 Wiki todo ideas
 * faq
