@@ -37,16 +37,16 @@ This page serves as the main tracker for the project. It outlines the planned ma
 | Task | Category | Status |
 |------|----------|--------|
 | [ ] ✨ **Feature:** Add force calibration | `Feature` | 🟡 **In Progress** |
-| [ ] ✨ **Feature:** Congruent data save to .csv | `Feature` | ✅ **Done** |
-| [ ] ✨ **Feature:** Add move till force or angle command | `Feature` | ✅ **Done**  |
-| [ ] ✨ **Feature:** Add user input and corresponding logic command | `Feature` | ✅ **Done**  |
+| [x] ✨ **Feature:** Congruent data save to .csv | `Feature` | ✅ **Done** |
+| [x] ✨ **Feature:** Add move till force or angle command | `Feature` | ✅ **Done**  |
+| [x] ✨ **Feature:** Add user input and corresponding logic command | `Feature` | ✅ **Done**  |
 | [ ] 📝 **Documentation:** Create wiki on protocol commands and format | `Docs` | ⏳ Pending |
 | [ ] 🎨 **Design:** Update UI to have real time graphs | `Design` | ⏳ Pending |
 | [ ] 🎨 **Design:** Expose limit switches to UI | `Design` | ⏳ Pending |
 | [ ] 📝 **Documentation:** Create README with setup instructions | `Docs` | ⏳ Pending |
 | [ ] 🐛 **Bug Fix:** Make stepper motor more smooth | `Bug` | ⏳ Pending |
 | [ ] 🐛 **Bug Fix:** Handle case where shared memory does not start causing errors | `Bug` | 🟡 **In Progress** |
-| [ ] 🐛 **Bug Fix:** periodic force sensor null value (ptached 0.1.2- too fast polling) | `Bug` | ✅ **Done**  |
+| [x] 🐛 **Bug Fix:** periodic force sensor null value (ptached 0.1.2- too fast polling) | `Bug` | ✅ **Done**  |
 | [ ] 🔧 **Refactor:** Clean up code in `stepper_motor.py` | `Refactor` | ⏳ Pending  |
 | [ ] 🖥 **Hardware:** Fix wheel attachment | `Hardware` | ⏳ Pending  |
 
