@@ -38,7 +38,8 @@ This page serves as the main tracker for the project. It outlines the planned ma
 |------|----------|--------|
 | [ ] ✨ **Feature:** Add force calibration | `Feature` | 🟡 **In Progress** |
 | [ ] ✨ **Feature:** Congruent data save to .csv | `Feature` | ✅ **Done** |
-| [ ] ✨ **Feature:** Add more commands to `protocol_runner.py` (move till force, move till force or angle) | `Feature` | ✅ **Done**  |
+| [ ] ✨ **Feature:** Add move till force or angle command | `Feature` | ✅ **Done**  |
+| [ ] ✨ **Feature:** Add user input and corresponding logic command | `Feature` | ✅ **Done**  |
 | [ ] 📝 **Documentation:** Create wiki on protocol commands and format | `Docs` | ⏳ Pending |
 | [ ] 🎨 **Design:** Update UI to have real time graphs | `Design` | ⏳ Pending |
 | [ ] 🎨 **Design:** Expose limit switches to UI | `Design` | ⏳ Pending |
