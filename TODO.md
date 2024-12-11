@@ -36,25 +36,25 @@ This page serves as the main tracker for the project. It outlines the planned ma
 
 | Task | Category | Status |
 |------|----------|--------|
-| [ ] ✨ **Feature:** Add force calibration | `Feature` | 🟡 **In Progress** |
+| [ ] ✨ **Feature:** Add force calibration | `Feature` | ✅ **Done** |
 | [x] ✨ **Feature:** Congruent data save to .csv | `Feature` | ✅ **Done** |
 | [x] ✨ **Feature:** Add move till force or angle command | `Feature` | ✅ **Done**  |
 | [x] ✨ **Feature:** Add user input and corresponding logic command | `Feature` | ✅ **Done**  |
-| [ ] 📝 **Documentation:** Create wiki on protocol commands and format | `Docs` | ⏳ Pending |
-| [ ] 🎨 **Design:** Update UI to have real time graphs | `Design` | ⏳ Pending |
+| [ ] 📝 **Documentation:** Create wiki on protocol commands and format | `Docs` | 🟡 **In Progress**|
+| [x] 🎨 **Design:** Update UI to have real time graphs | `Design` | ✅ **Done** |
 | [ ] 🎨 **Design:** Expose limit switches to UI | `Design` | ⏳ Pending |
-| [ ] 📝 **Documentation:** Create README with setup instructions | `Docs` | ⏳ Pending |
-| [ ] 🐛 **Bug Fix:** Make stepper motor more smooth | `Bug` | ⏳ Pending |
-| [ ] 🐛 **Bug Fix:** Handle case where shared memory does not start causing errors | `Bug` | 🟡 **In Progress** |
-| [x] 🐛 **Bug Fix:** periodic force sensor null value (ptached 0.1.2- too fast polling) | `Bug` | ✅ **Done**  |
+| [ ] 📝 **Documentation:** Create README with setup instructions | `Docs` | 🟡 **In Progress** |
+| [ ] 🐛 **Bug Fix:** Make stepper motor more smooth | `Bug` | ✅ **Done** |
+| [x] 🐛 **Bug Fix:** Handle case where shared memory does not start causing errors | `Bug` | ✅ **Done** |
+| [x] 🐛 **Bug Fix:** periodic force sensor null value (patched 0.1.2- too fast polling) | `Bug` | ✅ **Done**  |
 | [ ] 🔧 **Refactor:** Clean up code in `stepper_motor.py` | `Refactor` | ⏳ Pending  |
-| [ ] 🖥 **Hardware:** Fix wheel attachment | `Hardware` | ⏳ Pending  |
+| [x] 🖥 **Hardware:** Fix wheel attachment | `Hardware` | ✅ **Done**  |
 
 ---
 
 ## 🌟 **Major Release 0.3.0: Automation and quality of life updates** 
 
-### Release Status: 🟡 **In Progress**
+### Release Status: ⏳ Pending 
 
 **Goal:** Make code self starting and self sufficient 
 
@@ -62,6 +62,8 @@ This page serves as the main tracker for the project. It outlines the planned ma
 |------|----------|--------|
 | [ ] ✨ **Feature:** Protocol pause feature | `Feature` | ⏳ Pending  |
 | [ ] ✨ **Feature:** PDF export | `Feature` | ⏳ Pending |
+| [x] ✨ **Feature:** Automatic Start Up on boot| `Feature` | ⏳ Pending |
+| [x] 🎨 **Design:** Add Protocol Step Tracker | `Design` | ✅ Done |
 | [ ] ✨ **Feature:** conversion to MATLAB biax code angle vs. force graph | `Feature` | ⏳ Pending |
 | [ ] 📝 **Documentation:** Add more to release 0.3.0 todo | `Docs` | ⏳ Pending |
 | [x] 🐛 **Bug Fix:** Check scale on 7inch screen | `Bug` | ⏳ Pending |
