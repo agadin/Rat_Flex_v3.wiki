@@ -66,6 +66,7 @@ This page serves as the main tracker for the project. It outlines the planned ma
 | Task | Category | Status |
 |------|----------|--------|
 | [ ] ✨ **Feature:** Protocol pause feature | `Feature` | ⏳ Pending  |
+| [ ] ✨ **Feature:** Move for duration command | `Feature` | ⏳ Pending  |
 | [ ] ✨ **Feature:** Protocol duration estimator | `Feature` | ⏳ Pending  |
 | [ ] ✨ **Feature:** PDF export | `Feature` | ⏳ Pending |
 | [ ] 🎨 **Design:** Add Protocol Step Tracker | `Design` | 🟡 **In Progress** |
