@@ -71,7 +71,8 @@ This page serves as the main tracker for the project. It outlines the planned ma
 | [ ] ✨ **Feature:** PDF export | `Feature` | ⏳ Pending |
 | [ ] 🎨 **Design:** Add Protocol Step Tracker | `Design` | 🟡 **In Progress** |
 | [ ] 🎨 **Design:** Optional color code graph data to protocol step live| `Design` | ⏳ Pending |
-| [ ] 🎨 **Design:** User indicating live which steps to drop (drop in pairs) | `Design` | ⏳ Pending |
+| [ ] 🎨 **Design:** Optional color code graph data to protocol step live| `Design` | ⏳ Pending |
+| [ ] 🎨 **Design:** Add subject information blanks | `Design` | ⏳ Pending |
 | [ ] 🎨 **Design:** Start up animation | `Design` | ⏳ Pending |
 | [ ] ✨ **Feature:** Conversion to MATLAB biax code angle vs. force graph | `Feature` | ⏳ Pending |
 | [ ] 📝 **Documentation:** Add more to release 0.3.0 todo | `Docs` | ⏳ Pending |
@@ -83,3 +84,4 @@ This page serves as the main tracker for the project. It outlines the planned ma
 
 # 📋 Wiki todo ideas
 * faq
+* Create a master file of some sorts that contains subject information, protocol to be run, and UI preferences.
