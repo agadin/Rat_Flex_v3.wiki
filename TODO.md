@@ -41,11 +41,12 @@ This page serves as the main tracker for the project. It outlines the planned ma
 | [x] ✨ **Feature:** Add move till force or angle command | `Feature` | ✅ **Done**  |
 | [x] ✨ **Feature:** Add calibrated force to wait | `Feature` | ✅ **Done**  |
 | [ ] ✨ **Feature:** Real time force viewing when idle | `Feature` | 🟡 **In Progress** |
+| [ ] ✨ **Feature:** Add jog mode function | `Feature` | 🟡 **In Progress** |
 | [x] ✨ **Feature:** Add user input and corresponding logic command | `Feature` | ✅ **Done**  |
 | [ ] 📝 **Documentation:** Create wiki on protocol commands and format | `Docs` | 🟡 **In Progress**|
 | [x] 🎨 **Design:** Update UI to have real time graphs | `Design` | ✅ **Done** |
 | [ ] 🎨 **Design:** Expose limit switches to UI and other connection status | `Design` | ⏳ Pending |
-| [ ] ✨ **Feature:** Save settings.txt and variables to folder name | `Design` | 🟡 **In Progress** |
+| [ ] ✨ **Feature:** Save settings.txt and variables to folder name | `Feature` | 🟡 **In Progress** |
 | [ ] 📝 **Documentation:** Create README with setup instructions | `Docs` | 🟡 **In Progress** |
 | [x] 🐛 **Bug Fix:** Make stepper motor more smooth | `Bug` | ✅ **Done** |
 | [x] 🐛 **Bug Fix:** Handle case where shared memory does not start causing errors | `Bug` | ✅ **Done** |
