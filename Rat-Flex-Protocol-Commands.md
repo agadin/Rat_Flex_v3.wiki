@@ -5,7 +5,7 @@ Rat Flex reads commands line by line out of a .txt file specified by the user. T
 ---
 
 ## Command: `calibrate`
-The `calibrate` command initializes and resets the system to a baseline state. The motor must be calibrated before any other commands can be sent, but does not have to be calculated for each protocol (but can be if user desires). The motor will always use the most recent calibration data unless the load_calibration command is ran (see [Load_calibration](##load_calibration) section for more details).
+The `calibrate` command initializes and resets the system to a baseline state. The motor must be calibrated before any other commands can be sent, but does not have to be calculated for each protocol (but can be if user desires). The motor will always use the most recent calibration data unless the load_calibration command is ran (see [Load_calibration](## Command: `Load_calibration`) section for more details).
 
 ### Inputs
 - **None**
