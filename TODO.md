@@ -45,6 +45,7 @@ This page serves as the main tracker for the project. It outlines the planned ma
 | [ ] 📝 **Documentation:** Create wiki on protocol commands and format | `Docs` | 🟡 **In Progress**|
 | [x] 🎨 **Design:** Update UI to have real time graphs | `Design` | ✅ **Done** |
 | [ ] 🎨 **Design:** Expose limit switches to UI and other connection status | `Design` | ⏳ Pending |
+| [ ] ✨ **Feature:** Save settings.txt and variables to folder name | `Design` | 🟡 **In Progress** |
 | [ ] 📝 **Documentation:** Create README with setup instructions | `Docs` | 🟡 **In Progress** |
 | [x] 🐛 **Bug Fix:** Make stepper motor more smooth | `Bug` | ✅ **Done** |
 | [x] 🐛 **Bug Fix:** Handle case where shared memory does not start causing errors | `Bug` | ✅ **Done** |
@@ -67,6 +68,8 @@ This page serves as the main tracker for the project. It outlines the planned ma
 | [ ] ✨ **Feature:** Protocol duration estimator | `Feature` | ⏳ Pending  |
 | [ ] ✨ **Feature:** PDF export | `Feature` | ⏳ Pending |
 | [ ] 🎨 **Design:** Add Protocol Step Tracker | `Design` | 🟡 **In Progress** |
+| [ ] 🎨 **Design:** Optional color code graph data to protocol step live| `Design` | ⏳ Pending |
+| [ ] 🎨 **Design:** User indicating live which steps to drop (drop in pairs) | `Design` | ⏳ Pending |
 | [ ] 🎨 **Design:** Start up animation | `Design` | ⏳ Pending |
 | [ ] ✨ **Feature:** Conversion to MATLAB biax code angle vs. force graph | `Feature` | ⏳ Pending |
 | [ ] 📝 **Documentation:** Add more to release 0.3.0 todo | `Docs` | ⏳ Pending |
