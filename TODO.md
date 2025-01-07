@@ -36,17 +36,17 @@ This page serves as the main tracker for the project. It outlines the planned ma
 
 | Task | Category | Status |
 |------|----------|--------|
-| [ ] ✨ **Feature:** Add force calibration | `Feature` | ✅ **Done** |
+| [x] ✨ **Feature:** Add force calibration | `Feature` | ✅ **Done** |
 | [x] ✨ **Feature:** Congruent data save to .csv | `Feature` | ✅ **Done** |
 | [x] ✨ **Feature:** Add move till force or angle command | `Feature` | ✅ **Done**  |
-| [ ] ✨ **Feature:** Add calibrated force to wait | `Feature` | 🟡 **In Progress** |
+| [x] ✨ **Feature:** Add calibrated force to wait | `Feature` | ✅ **Done**  |
 | [ ] ✨ **Feature:** Real time force viewing when idle | `Feature` | 🟡 **In Progress** |
 | [x] ✨ **Feature:** Add user input and corresponding logic command | `Feature` | ✅ **Done**  |
 | [ ] 📝 **Documentation:** Create wiki on protocol commands and format | `Docs` | 🟡 **In Progress**|
 | [x] 🎨 **Design:** Update UI to have real time graphs | `Design` | ✅ **Done** |
 | [ ] 🎨 **Design:** Expose limit switches to UI and other connection status | `Design` | ⏳ Pending |
 | [ ] 📝 **Documentation:** Create README with setup instructions | `Docs` | 🟡 **In Progress** |
-| [ ] 🐛 **Bug Fix:** Make stepper motor more smooth | `Bug` | ✅ **Done** |
+| [x] 🐛 **Bug Fix:** Make stepper motor more smooth | `Bug` | ✅ **Done** |
 | [x] 🐛 **Bug Fix:** Handle case where shared memory does not start causing errors | `Bug` | ✅ **Done** |
 | [x] 🐛 **Bug Fix:** periodic force sensor null value (patched 0.1.2- too fast polling) | `Bug` | ✅ **Done**  |
 | [ ] 🔧 **Refactor:** Clean up code in `stepper_motor.py` | `Refactor` | ⏳ Pending  |
