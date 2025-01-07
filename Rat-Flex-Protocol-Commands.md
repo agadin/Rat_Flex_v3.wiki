@@ -49,27 +49,75 @@ Moves the arm to 45°. Automatically calculates the direction.
 ```
 Move_to_angle: 170, min_force, variable_1
 ```
-Moves the arm to 170°. Automatically calculates the direction. After moving calculated the minimum force (calibrated) and stores that value 
+Moves the arm to 170°. Automatically calculates the direction. After moving calculated the minimum force (calibrated) and stores that value to the name that the user specifies. This string can be used in place of an input in later steps to retrieve the stored value.
 
 ### Additional Notes
 - The command is case-sensitive and must be written as `Move_to_angle`.
 - Angle can be a String which calls the value stored in that variable name (See User Variables Wiki Page and [Wait_for_user_input](##Wait_for_user_input) Section for more details on how to set and use variable names.
+- This command will always go to the target angle regardless of the read force.
 
 
 ---
 
 ## Command: `wait`
-
-### Description
 Pauses the protocol for a specified number of seconds.
 
 ### Inputs
 - **Duration** (Required): The time in seconds to wait.
   - **Type**: Integer or Float
-  - **Example**: `wait:5`
+
+**Format**:
+```
+wait: Duration
+```
+
+**Examples**: 
+```
+wait: 5
+```
+Waits 5 seconds.
+
+```
+wait: variable_2
+```
+Waits for variable_2 seconds.
+
 
 ### Additional Notes
-- This command allows the system to stabilize or perform external actions during the wait period.
+- This will wait for the designated time specific by the integer or string.
+- Data will be recorded at 30Hz in the .csv file.
+- The force is calibrated by using an averaged zero force value taken during calibration when no movement is occuring.
+
+---
+
+## Command: `Load_calibration`
+Loads a calibration file specified.
+
+### Inputs
+- **file_path** (Required): The time in seconds to wait.
+  - **Type**: Integer or Float
+
+**Format**:
+```
+Load_calibration: file_path
+```
+
+**Examples**: 
+```
+Load_calibration: ./calibration.txt
+```
+Loads the calibration.txt in the current working directory. Usually in the `Rat_Flex_V3` folder.
+
+```
+Load_calibration: /users/documents/
+```
+Loads the calibration.txt in the user's document's folder.
+
+
+### Additional Notes
+- `calibration.txt` is optional. If not provided at end of path, `calibration.txt` will be added automatically.
+- All successive steps will use this calibration file going forward until `Load_calibration` or the `calibrate` command.
+- This command is useful if the user wants a protocol to run on a calibration file made from a previous test.
 
 ---
 
