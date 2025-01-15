@@ -91,3 +91,4 @@ This page serves as the main tracker for the project. It outlines the planned ma
 * ID tags are 4 digits number
 * Date year moth day (all together) _ animal ID _ trial number (1 default)
 Ex: 20250105_6419
+* Make generic input fields on the UI (ie input_1, input_2, etc). that the user can use
