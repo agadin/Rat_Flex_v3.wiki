@@ -121,6 +121,23 @@ Loads the calibration.txt in the user's document's folder.
 
 ---
 
+## Command: `no_save`
+Disables saving of the file to its own folder. Can be called at any time in the protocol.
+
+### Inputs
+- None
+
+**Format**:
+```
+no_save:
+```
+
+### Additional Notes
+- Used in the jog protocols
+- Can be useful when testing new protocols and saving the data is not wanted
+
+---
+
 ### Example Protocol
 ```plaintext
 calibrate
