@@ -40,7 +40,7 @@ This page serves as the main tracker for the project. It outlines the planned ma
 | [x] ✨ **Feature:** Congruent data save to .csv | `Feature` | ✅ **Done** |
 | [x] ✨ **Feature:** Add move till force or angle command | `Feature` | ✅ **Done**  |
 | [x] ✨ **Feature:** Add calibrated force to wait | `Feature` | ✅ **Done**  |
-| [ ] ✨ **Feature:** Real time force viewing when idle | `Feature` | 🟡 **In Progress** |
+| [ ] ✨ **Feature:** Real time force viewing when idle | `Feature` | ✅ **Done** |
 | [ ] ✨ **Feature:** Add jog mode function | `Feature` | 🟡 **In Progress** |
 | [x] ✨ **Feature:** Add user input and corresponding logic command | `Feature` | ✅ **Done**  |
 | [x] 📝 **Documentation:** Create wiki on protocol commands and format | `Docs` | ✅ **Done** |
@@ -75,7 +75,6 @@ This page serves as the main tracker for the project. It outlines the planned ma
 | [ ] 🎨 **Design:** Boot up splash screen | `Design` | ⏳ Pending |
 | [ ] 🎨 **Design:** Add an optional notes section to UI, have save in folder| `Design` | ⏳ Pending |
 | [ ] 🎨 **Design:** Add subject information blanks | `Design` | ⏳ Pending |
-| [ ] 🎨 **Design:** Start up animation | `Design` | ⏳ Pending |
 | [ ] ✨ **Feature:** Conversion to MATLAB biax code angle vs. force graph | `Feature` | ⏳ Pending |
 | [ ] 📝 **Documentation:** Add more to release 0.3.0 todo | `Docs` | ⏳ Pending |
 | [ ] 🐛 **Bug Fix:** Check scale on 7inch screen | `Bug` | ⏳ Pending |
