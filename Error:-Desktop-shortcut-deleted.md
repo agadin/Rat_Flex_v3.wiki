@@ -24,7 +24,7 @@ Paste the following lines into the file:
 [Desktop Entry]
 Name=RATFLEx
 Comment=Start RATFLEx Application
-Exec=lxterminal --working-directory=/home/pi/RATFLEx/ratflex --command="bash -c 'echo Starting... && source venv/bin/activate && python main.py; exec bash'"
+Exec=lxterminal --working-directory=/home/pi/RATFLEx/ratflex --command="bash -c 'source venv/bin/activate && python protocol_runner.py && python main.py; exec bash'"
 Icon=utilities-terminal
 Terminal=true
 Type=Application
