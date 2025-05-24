@@ -61,27 +61,36 @@ This page serves as the main tracker for the project. It outlines the planned ma
 
 | Task | Category | Status |
 |------|----------|--------|
+| [x] ✨ **Feature:** Move for duration command | `Feature` |  ✅ **Done**   |
+| [x] ✨ **Feature:** Automatic Start Up on boot| `Feature` |  ✅ **Done**  |
+| [x] ✨ **Feature:** Make generic input fields on the UI| `Feature` | ✅ **Done**  |
+| [x] 🎨 **Design:** Add Protocol Step Tracker | `Design` |  ✅ **Done**  |
+| [x] 🎨 **Design:** Boot up splash screen | `Design` |  ✅ **Done**  |
+| [x] 🎨 **Design:** Add subject information blanks | `Design` |  ✅ **Done**  |
+| [x] 📝 **Documentation:** Add more to release 0.3.0 todo | `Docs` |  ✅ **Done**  |
+| [x] 🔧 **Refactor:** Clean up code in `stepper_motor.py` | `Refactor` |  ✅ **Done**   |
+| [x] 🔧 **Refactor:** Add project folder to redis | `Refactor` |  ✅ **Done**  |
+| [x] 📝 **Documentation:** Create README with setup instructions | `Docs` |  ✅ **Done** |
+
+
+---
+
+## 🌟 **Major Release 0.4.0: Final Touches
+
+### Release Status: ⏳ Pending 
+
+**Goal:** Prepare and educate for future use
+| Task | Category | Status |
+|------|----------|--------|
 | [ ] ✨ **Feature:** Protocol pause feature | `Feature` | ⏳ Pending  |
-| [ ] ✨ **Feature:** Move for duration command | `Feature` | ⏳ Pending  |
 | [ ] ✨ **Feature:** Protocol duration estimator | `Feature` | ⏳ Pending  |
 | [ ] ✨ **Feature:** PDF export | `Feature` | ⏳ Pending |
 | [ ] 🎨 **Design:** Expose limit switches to UI and other connection status | `Design` | ⏳ Pending |
-| [ ] ✨ **Feature:** Automatic Start Up on boot| `Feature` | ⏳ Pending |
-| [ ] ✨ **Feature:** Make generic input fields on the UI| `Feature` | ✅ **Done**  |
-| [ ] 🎨 **Design:** Add Protocol Step Tracker | `Design` | 🟡 **In Progress** |
 | [ ] 🎨 **Design:** Optional color code graph data to protocol step live| `Design` | ⏳ Pending |
-| [ ] 🎨 **Design:** Boot up splash screen | `Design` | ⏳ Pending |
-| [ ] 🎨 **Design:** Add an optional notes section to UI, have save in folder| `Design` | ⏳ Pending |
-| [ ] 🎨 **Design:** Add subject information blanks | `Design` | ⏳ Pending |
-| [ ] ✨ **Feature:** Conversion to MATLAB biax code angle vs. force graph | `Feature` | ⏳ Pending |
-| [ ] 📝 **Documentation:** Add more to release 0.3.0 todo | `Docs` | ⏳ Pending |
 | [ ] 🐛 **Bug Fix:** Check scale on 7inch screen | `Bug` | ⏳ Pending |
-| [ ] 🔧 **Refactor:** Clean up code in `stepper_motor.py` | `Refactor` | ⏳ Pending  |
-| [ ] 🔧 **Refactor:** Add project folder to redis | `Refactor` | 🟡 **In Progress** |
+| [ ] ✨ **Feature:** Conversion to MATLAB biax code angle vs. force graph | `Feature` | ⏳ Pending |
+| [ ] 🎨 **Design:** Add an optional notes section to UI, have save in folder| `Design` | ⏳ Pending |
 | [ ] ✨ **Feature:** Save settings.txt and variables to folder name | `Feature` | 🟡 **In Progress** |
-| [ ] 📝 **Documentation:** Create README with setup instructions | `Docs` | 🟡 **In Progress** |
-
-
 
 ---
 
