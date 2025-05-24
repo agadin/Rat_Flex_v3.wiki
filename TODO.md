@@ -28,9 +28,9 @@ This page serves as the main tracker for the project. It outlines the planned ma
 
 ---
 
-## 🌟 **Major Release 0.2.0: Enhanced Features** 🟡
+## 🌟 **Major Release 0.2.0: Enhanced Features** ✅
 
-### Release Status: 🟡 **In Progress**
+### Release Status: ✅ **Done**
 
 **Goal:** Introduce new features and improvements based on feedback from the initial prototype.
 
@@ -41,7 +41,7 @@ This page serves as the main tracker for the project. It outlines the planned ma
 | [x] ✨ **Feature:** Add move till force or angle command | `Feature` | ✅ **Done**  |
 | [x] ✨ **Feature:** Add calibrated force to wait | `Feature` | ✅ **Done**  |
 | [x] ✨ **Feature:** Real time force viewing when idle | `Feature` | ✅ **Done** |
-| [ ] ✨ **Feature:** Add jog mode function | `Feature` | 🟡 **In Progress** |
+| [x] ✨ **Feature:** Add jog mode function | `Feature` |  ✅ **Done** |
 | [x] ✨ **Feature:** Add user input and corresponding logic command | `Feature` | ✅ **Done**  |
 | [x] 📝 **Documentation:** Create wiki on protocol commands and format | `Docs` | ✅ **Done** |
 | [x] 🎨 **Design:** Update UI to have real time graphs | `Design` | ✅ **Done** |
