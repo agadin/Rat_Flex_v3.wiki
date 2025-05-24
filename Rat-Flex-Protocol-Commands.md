@@ -137,6 +137,142 @@ no_save:
 - Can be useful when testing new protocols and saving the data is not wanted
 
 ---
+## Command: `Move_to_angle_jog`
+
+Quick positioning move that **does not** record data.
+
+### Inputs
+
+* **Angle** (Required): Target angle in degrees.
+
+  * **Type**: Integer, Float, or String (variable/expression)
+* **Metric** (Optional): Metric to calculate after completing the move.
+
+  * **Type**: String
+  * **Value**: `min_force`, `max_force`, `final_force`, `min_angle`, `max_angle`, `final_angle`, `final_time`, `start_time`, or `total_time`
+* **variable\_name** (Required if *Metric* present): Name to store the calculated metric.
+
+  * **Type**: String (case‑sensitive, no commas)
+
+**Format**:
+
+```text
+Move_to_angle_jog: Angle [, Metric , variable_name]
+```
+
+**Examples**:
+
+```text
+Move_to_angle_jog: 30
+```
+
+Positions the limb at 30 ° without creating a CSV or folder.
+
+```text
+Move_to_angle_jog: 45, final_force, align_force
+```
+
+Jog to 45 °, then capture the final calibrated force and store it under the variable name `align_force` (this one **will** write a single snapshot row).
+
+### Additional Notes
+
+* Uses the same step delay as `Move_to_angle` for precise control.
+* Internally toggles `no_save`; the run re‑enables saving on the next command that writes data.
+* Ideal for limb alignment, surgeon hand‑offs, or UI jogging between trials.
+
+---
+
+## Command: `Move_to_angle_fast`
+
+High‑speed sweep with minimal overhead.
+
+### Inputs
+
+* **Angle** (Required): Target angle in degrees.
+
+  * **Type**: Integer, Float, or String
+* **MaxForce** (Optional): Abort threshold; motion stops if `force ≥ MaxForce` before reaching the angle.
+
+  * **Type**: Float
+
+**Format**:
+
+```text
+Move_to_angle_fast: Angle [, MaxForce]
+```
+
+**Examples**:
+
+```text
+Move_to_angle_fast: 90
+```
+
+Moves rapidly to 90 ° (≈ 1 ms per step).
+
+```text
+Move_to_angle_fast: 120, 0.4
+```
+
+Sweeps toward 120 ° but aborts early if force hits 0.4 N.
+
+### Additional Notes
+
+* Continuous force polling is disabled, reducing per‑step delay to **≈ 1 ms** (vs 7–10 ms in standard moves).
+* Best for high‑speed cyclic loading when live force feedback is not essential.
+
+---
+
+## Command: `Move_to_angle_refast`
+
+Configurable fast move giving control over **when** force is sampled and how long the sweep takes.
+
+### Inputs
+
+* **Angle** (Required): Target angle in degrees.
+
+  * **Type**: Integer, Float, or String
+* **Mode** (Optional): Sampling/timing strategy.
+
+  * **Type**: String
+  * **Value**: *(blank)*, `halfrate`, or `duration`
+* **Target** (Required if *Mode = `duration`*): Desired move duration in seconds.
+
+  * **Type**: Float
+
+**Format**:
+
+```text
+Move_to_angle_refast: Angle [, Mode] [, Target]
+```
+
+**Examples**:
+
+```text
+Move_to_angle_refast: 135
+```
+
+Fastest possible move to 135 °, no force reads (same as `Move_to_angle_fast`).
+
+```text
+Move_to_angle_refast: 90, halfrate
+```
+
+Captures force every other step—≈ 2 ms per step—balancing speed and data density.
+
+```text
+Move_to_angle_refast: 45, duration, 0.5
+```
+
+Completes the sweep to 45 ° in exactly 0.5 s (custom step delay calculated automatically).
+
+### Additional Notes
+
+* **halfrate**: Reads force on odd steps only, doubling the sampling interval.
+* **duration**: Calculates a per‑step delay so `total_move_time ≈ Target` (half‑step timing as in code).
+* If *Mode* is left blank the command behaves exactly like `Move_to_angle_fast`.
+* Use for synchronized recordings (e.g., video, EMG) where timing is critical but you still need a fast sweep.
+
+---
 
 ### Example Protocol
 ```plaintext
@@ -174,7 +310,8 @@ Move_to_angle:90
 - Maintain proper syntax for successful execution.
 - Follow logical sequences for operations to avoid unexpected behavior.
 
----
 
-For any questions or further clarifications, please contact the development team.
+
+
+
 
