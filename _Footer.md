@@ -1,4 +1,4 @@
-eed Help?
+Need Help?
 
 Open an Issue: https://github.com/agadin/Rat_Flex_v3/issues
 
