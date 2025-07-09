@@ -2,7 +2,8 @@
 1. Locate the RatFlex system on the lab bench, ensuring it is on a stable, level surface to prevent vibration during testing.
 2. Find the Waveshare power switch on the side of the unit, labeled “ON/OFF.”
 3. Flip the switch to “ON.”
-[Image of Waveshare hat with a red arrow showing the power switch]()
+
+![Image of Waveshare hat with a red arrow showing the power switch](https://raw.githubusercontent.com/agadin/Rat_Flex_v3/refs/heads/main/img/wavesharehat_power.png)
 * You should immediately see a red LED indicator light up, confirming the unit has power.
 * If the light does not appear, check the power cable connections to the Raspberry Pi and power supply.
 
@@ -25,9 +26,12 @@
 
 # Launching the Software
 1. On the Raspberry Pi desktop, locate the RatFlex software icon (often named “RatFlex” or with a test icon).
+
 ![Ratflex Icon](https://raw.githubusercontent.com/agadin/Rat_Flex_v3/refs/heads/main/img/ratfav.png)
+
 2. Double-click the icon to open the program.
 3. Wait for the software to load to its main interface, displaying:
+
 ![Ratflex Home Screen](https://raw.githubusercontent.com/agadin/Rat_Flex_v3/refs/heads/main/img/ratflexhomescreen.png)
 
 # Preparing the Animal
@@ -59,7 +63,9 @@
 
 # Device Calibration
 1. With the animal on the platform but not yet hooked up, navigate to the RatFlex software and click the “Calibrate” button.
+
 ![Raflex Calibrate Button](https://raw.githubusercontent.com/agadin/Rat_Flex_v3/refs/heads/main/img/ratflexhomescreencalbirate.png)
+
 2. The device will perform a calibration sequence:
 * The actuator will move to its limit positions.
 * Limit switches will be triggered to define mechanical limits.
@@ -78,9 +84,12 @@
 4. Align the elbow with the actuator’s rotation center and (with the elbow hooked into the upside down U of the candy cane) insert the longer end into correct opening in the ramp.
 * The shoulder always goes at the base of the ramp, while the elbow goes at the peak
 5. Secure the wrist to the platform using provided Velcro  restraints, ensuring the anterior side of the forearm is facing up and the palm towards the body (not the head/feet).
+
 ![Arm Position Simple](https://raw.githubusercontent.com/agadin/Rat_Flex_v3/refs/heads/main/img/armpositionsimple.png)
+
 6. Verify that the limb is not under tension and is at a natural 90° angle.
 * If undertension/not at a 90°, slide the platform back and forth until the arm is positioned at 90° relative to itself
+
 ![Arm Positioning Overview](https://raw.githubusercontent.com/agadin/Rat_Flex_v3/refs/heads/main/img/RatHookedupsimple.png)
 
 # Running the Protocol
