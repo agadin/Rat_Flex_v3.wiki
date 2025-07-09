@@ -9,7 +9,7 @@
 
 | 🌐 Section                   | 📄 Page                                                  |
 | ---------------------------- | -------------------------------------------------------- |
-| **Get Started**              | [Getting Started](https://chatgpt.com/c/Getting-Started)                    |
+| **Get Started**              | [Getting Started](https://github.com/agadin/Rat_Flex_v3/wiki/RatFlex-Device-Protocol-(Detailed))                |
 | **Hardware Build**           | [Hardware Build Guide](https://github.com/agadin/Rat_Flex_v3/wiki/Quick-Start-Guide)             |
 | **Software Setup**           | [Software Installation](https://chatgpt.com/c/Software-Installation)        |
 | **Protocols**                | [Protocol Builder & Library](https://github.com/agadin/Rat_Flex_v3/wiki/Rat-Flex-Protocol-Commands)|
