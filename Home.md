@@ -9,13 +9,13 @@
 
 | 🌐 Section                   | 📄 Page                                                  |
 | ---------------------------- | -------------------------------------------------------- |
-| **Get Started**              | [[Getting Started](https://chatgpt.com/c/Getting-Started)](Getting-Started)                       |
-| **Hardware Build**           | [[Hardware Build Guide](https://chatgpt.com/c/Hardware-Build-Guide)](Hardware-Build-Guide)             |
-| **Software Setup**           | [[Software Installation](https://chatgpt.com/c/Software-Installation)](Software-Installation)           |
-| **Protocols**                | [[Protocol Builder & Library](https://chatgpt.com/c/Protocols)](Protocols)                  |
-| **Calibration & Validation** | [[Calibration and Validation](https://chatgpt.com/c/Calibration-and-Validation)](Calibration-and-Validation) |
-| **[Troubleshooting](https://chatgpt.com/c/Troubleshooting)**          | [Troubleshooting](Troubleshooting)                       |
-| **Roadmap / [TODO](https://chatgpt.com/c/TODO)**           | [TODO](TODO)                                             |
+| **Get Started**              | [Getting Started](https://chatgpt.com/c/Getting-Started)                    |
+| **Hardware Build**           | [Hardware Build Guide](https://github.com/agadin/Rat_Flex_v3/wiki/Quick-Start-Guide)             |
+| **Software Setup**           | [Software Installation](https://chatgpt.com/c/Software-Installation)        |
+| **Protocols**                | [Protocol Builder & Library](https://github.com/agadin/Rat_Flex_v3/wiki/Rat-Flex-Protocol-Commands)|
+| **Calibration & Validation** | [Calibration and Validation]() |
+| **Troubleshooting** | [Troubleshooting](https://github.com/agadin/Rat_Flex_v3/wiki/Error:-Desktop-shortcut-deleted)  |
+| **Roadmap**          | [TODO](https://github.com/agadin/Rat_Flex_v3/wiki/TODO)  |
 
 ---
 
