@@ -5,7 +5,7 @@ CSV inside into plots and statistics.
 > Works the same on the Raspberry Pi and in **detached (viewer) mode** on Mac/Windows. In
 > detached mode the layout is tuned for a laptop screen: the tables sit full‑width **below**
 > the plots so you never have to scroll them sideways. See
-> [Quick Start — Mac / Windows (Detached Mode)](Quick-Start-Mac-Windows-Detached-Mode).
+> [Quick Start — Mac / Windows (Detached Mode)](https://github.com/agadin/Rat_Flex_v3/wiki/Getting-Started-Mac-Windows-(detached-mode)).
 
 ---
 
